@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Pre-final Year B.Tech Student & Full Stack Developer",
   summary:
-    "A motivated Pre-final year B.tech student passionate about full-stack development, seeking an entry-level WordPress Developer position at RTcamp. Eager to leverage my skills in JavaScript, React, PHP, and Node.js to contribute to innovative WordPress solutions while deepening expertise in WordPress theme/plugin development, headless architectures, and cloud-based deployments.",
+    "Motivated pre-final year B.Tech student with a strong interest in data engineering, programming, and problem solving, seeking a Data Engineer Intern opportunity. Skilled in Python, SQL, and analytical thinking, with hands-on experience in developing technical projects and solving programming problems. Eager to apply my knowledge of databases, data processing, and logical reasoning to contribute effectively while continuously enhancing my technical and professional skills.",
   avatarUrl: "https://avatars.githubusercontent.com/u/218934603?v=4",
   skills: [
     {
